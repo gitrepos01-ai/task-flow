@@ -14,3 +14,4 @@ cd .
 npm install
 npm run dev
 ```
+## Development notes
